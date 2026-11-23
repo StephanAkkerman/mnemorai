@@ -15,6 +15,9 @@
 
 ---
 
+> [!IMPORTANT]
+> This is the open-source version of what eventually became [memrai.app](https://memrai.app/). We have since then continued to develop the closed-source version and fully focused on that project instead. It offers a free tier too, so have a look there!
+
 Tired of looking at boring flash cards and manually having to create them yourself? **mnemorai** leverages the power of AI to create unique, memorable connections for new vocabulary. Inspired by the research paper [SmartPhone: Exploring Keyword Mnemonic with Auto-generated Verbal and Visual Cues](https://arxiv.org/pdf/2305.10436.pdf), this tool automatically generates:
 
 *   **Phonetic Keyword Matches:** Finds words in your native language that sound similar to the target word.
