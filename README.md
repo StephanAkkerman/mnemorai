@@ -10,7 +10,6 @@
   <img alt="GitHub Actions Workflow Status" src="https://img.shields.io/github/actions/workflow/status/StephanAkkerman/mnemorai/pyversions.yml?label=python%203.10%20%7C%203.11%20%7C%203.12">
   <img src="https://img.shields.io/github/license/StephanAkkerman/mnemorai.svg?color=g" alt="License">
   <a href="https://github.com/psf/black"><img src="https://img.shields.io/badge/code%20style-black-000000.svg" alt="Code style: black"></a>
-  <a href="https://discord.gg/z56zRXtNR5"><img src="https://dcbadge.limes.pink/api/server/z56zRXtNR5?style=flat" alt="Discord Shield"/></a>
 </p>
 
 ---
